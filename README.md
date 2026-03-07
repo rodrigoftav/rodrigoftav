@@ -1,16 +1,16 @@
-## Hi there 👋
+# 💻 **Rodrigo Ferreira Tavares**
 
-<!--
-**rodrigoftav/rodrigoftav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Fullstack
+## 👋 Sobre mim
 
-Here are some ideas to get you started:
+Me chamo Rodrigo Ferreira Tavares, tenho 21 anos e sou estudante de Ciência da Computação na Universidade Federal do ABC, atualmente estou atuando como Analista de Desenvolvimento na Infinity HUB.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou Desenvolvedor Full-Stack com experiência no desenvolvimento e manutenção de aplicações web utilizando Node.js, TypeScript e React.
+
+## ⌨️ Tecnologias e Ferramentas
+
+![My Skills](https://skillicons.dev/icons?i=html,css,javascript,typescript,react,tailwind,docker,nodejs,express,git,github,mongo,linux&theme=dark)
+
+## 🔗 Contato
+
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/rodrigo-ferreira-tavares-368165225/)
