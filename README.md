@@ -3,7 +3,7 @@
 Desenvolvedor Fullstack
 ## 👋 Sobre mim
 
-Me chamo Rodrigo Ferreira Tavares, tenho 21 anos e sou estudante de Ciência da Computação na Universidade Federal do ABC, atualmente estou atuando como Analista de Desenvolvimento na Infinity HUB.
+Me chamo Rodrigo Ferreira Tavares, tenho 21 anos e sou estudante de Ciência da Computação na Universidade Federal do ABC, atualmente estou atuando como Estágiario em Engenharia de Software.
 
 Sou Desenvolvedor Full-Stack com experiência no desenvolvimento e manutenção de aplicações web utilizando Node.js, TypeScript e React.
 
